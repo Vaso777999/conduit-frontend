@@ -1,0 +1,256 @@
+- generic [ref=f1e2]:
+  - navigation [ref=f1e4]:
+    - generic:
+      - link "conduit" [ref=f1e5] [cursor=pointer]:
+        - /url: /
+      - list [ref=f1e6]:
+        - listitem [ref=f1e7]:
+          - link "Home" [ref=f1e8] [cursor=pointer]:
+            - /url: /
+        - listitem [ref=f1e9]:
+          - link " New Article" [ref=f1e10] [cursor=pointer]:
+            - /url: /editor
+            - generic [ref=f1e11]: 
+            - text: New Article
+        - listitem [ref=f1e12]:
+          - link " Settings" [ref=f1e13] [cursor=pointer]:
+            - /url: /settings
+            - generic [ref=f1e14]: 
+            - text: Settings
+        - listitem [ref=f1e15]:
+          - link "Vasyl Gurov" [ref=f1e16] [cursor=pointer]:
+            - /url: /profile/Vasyl%20Gurov
+  - generic [ref=f1e21]:
+    - generic [ref=f1e22]:
+      - list [ref=f1e24]:
+        - listitem [ref=f1e25]:
+          - generic [ref=f1e26] [cursor=pointer]: Your Feed
+        - listitem [ref=f1e27]:
+          - generic [ref=f1e28]: Global Feed
+        - text: 
+      - generic [ref=f1e29]:
+        - generic [ref=f1e240]:
+          - generic [ref=f1e242]:
+            - link [ref=f1e243] [cursor=pointer]:
+              - /url: /profile/Artem%20Bondar
+            - generic [ref=f1e245]:
+              - link "Artem Bondar" [ref=f1e246] [cursor=pointer]:
+                - /url: /profile/Artem%20Bondar
+              - generic [ref=f1e247]: January 27, 2024
+            - button " 2310" [ref=f1e249] [cursor=pointer]:
+              - generic [ref=f1e250]: 
+              - text: "2310"
+          - link [ref=f1e251] [cursor=pointer]:
+            - /url: /article/Discover-Bondar-Academy:-Your-Gateway-to-Efficient-Learning-1
+            - 'heading "Discover Bondar Academy: Your Gateway to Efficient Learning" [level=1] [ref=f1e252]'
+            - paragraph [ref=f1e253]: Discover Bondar Academy's unique place in the educational landscape, where value-focused and efficient learning approaches converge. Our goal is to rapidly enhance your professional technical skills, boosting your market competitiveness and paving the way for higher-paying job opportunities. The speed of your progress is in your hands – you set the pace, and we provide the solutions and support to help you achieve your desired outcomes.
+            - text: Read more...
+            - list [ref=f1e254]:
+              - listitem [ref=f1e255]: qa career
+              - listitem [ref=f1e256]: Bondar Academy
+              - listitem [ref=f1e257]: QA Skills
+              - listitem [ref=f1e258]: Value-Focused
+        - generic [ref=f1e260]:
+          - generic [ref=f1e262]:
+            - link [ref=f1e263] [cursor=pointer]:
+              - /url: /profile/Artem%20Bondar
+            - generic [ref=f1e265]:
+              - link "Artem Bondar" [ref=f1e266] [cursor=pointer]:
+                - /url: /profile/Artem%20Bondar
+              - generic [ref=f1e267]: January 27, 2024
+            - button " 505" [ref=f1e269] [cursor=pointer]:
+              - generic [ref=f1e270]: 
+              - text: "505"
+          - link [ref=f1e271] [cursor=pointer]:
+            - /url: /article/The-value-of-pre-recorded-video-classes.-The-most-efficient-approach-to-tranfer-the-knowledge-1
+            - heading "The value of pre-recorded video classes. The most efficient approach to tranfer the knowledge" [level=1] [ref=f1e272]
+            - paragraph [ref=f1e273]: As educational practices evolve, video tutorials have emerged as the most efficient method for imparting theoretical knowledge. At Bondar Academy, we prioritize expertly structured and crafted video tutorials, ensuring you learn quickly and effectively and advance your skills.
+            - text: Read more...
+            - list [ref=f1e274]:
+              - listitem [ref=f1e275]: Bondar Academy
+              - listitem [ref=f1e276]: Video Lectures
+              - listitem [ref=f1e277]: Tutorials
+        - generic [ref=f1e279]:
+          - generic [ref=f1e281]:
+            - link [ref=f1e282] [cursor=pointer]:
+              - /url: /profile/Artem%20Bondar
+            - generic [ref=f1e284]:
+              - link "Artem Bondar" [ref=f1e285] [cursor=pointer]:
+                - /url: /profile/Artem%20Bondar
+              - generic [ref=f1e286]: January 27, 2024
+            - button " 236" [ref=f1e288] [cursor=pointer]:
+              - generic [ref=f1e289]: 
+              - text: "236"
+          - link [ref=f1e290] [cursor=pointer]:
+            - /url: /article/Mastering-Knowledge-with-Self-Assessments:-Identifying-and-Bridging-Learning-Gaps-in-Education-1
+            - 'heading "Mastering Knowledge with Self-Assessments: Identifying and Bridging Learning Gaps in Education" [level=1] [ref=f1e291]'
+            - paragraph [ref=f1e292]: "Self-assessment is an essential tool for gauging your understanding of lecture material. It answers critical questions: Have you grasped everything correctly? Is there anything you've missed? Are you prepared for the next lesson? These assessments ensure that you build a solid foundation of knowledge, confidently and efficiently paving the way for swift progress and effective learning outcomes."
+            - text: Read more...
+            - list [ref=f1e293]:
+              - listitem [ref=f1e294]: Self-Assessment
+              - listitem [ref=f1e295]: Test
+              - listitem [ref=f1e296]: Exam
+        - generic [ref=f1e298]:
+          - generic [ref=f1e300]:
+            - link [ref=f1e301] [cursor=pointer]:
+              - /url: /profile/Artem%20Bondar
+            - generic [ref=f1e303]:
+              - link "Artem Bondar" [ref=f1e304] [cursor=pointer]:
+                - /url: /profile/Artem%20Bondar
+              - generic [ref=f1e305]: January 27, 2024
+            - button " 113" [ref=f1e307] [cursor=pointer]:
+              - generic [ref=f1e308]: 
+              - text: "113"
+          - link [ref=f1e309] [cursor=pointer]:
+            - /url: /article/Practical-Implementation-of-Skills:-Homework-Assignments-with-Instructor-Supervision-1
+            - 'heading "Practical Implementation of Skills: Homework Assignments with Instructor Supervision" [level=1] [ref=f1e310]'
+            - paragraph [ref=f1e311]: Knowledge or skills not reinforced through practical exercises can quickly fade, often faster than anticipated. Homework, particularly in tasks like writing your own code, is crucial for honing these skills and cementing your understanding. At Bondar Academy, we ensure this vital step by assigning homework, rigorously evaluating the outcomes, and providing valuable feedback to guide your learning journey.
+            - text: Read more...
+            - list [ref=f1e312]:
+              - listitem [ref=f1e313]: Homework
+              - listitem [ref=f1e314]: Assignments
+              - listitem [ref=f1e315]: Practice
+              - listitem [ref=f1e316]: Coding
+        - generic [ref=f1e318]:
+          - generic [ref=f1e320]:
+            - link [ref=f1e321] [cursor=pointer]:
+              - /url: /profile/Artem%20Bondar
+            - generic [ref=f1e323]:
+              - link "Artem Bondar" [ref=f1e324] [cursor=pointer]:
+                - /url: /profile/Artem%20Bondar
+              - generic [ref=f1e325]: January 27, 2024
+            - button " 111" [ref=f1e327] [cursor=pointer]:
+              - generic [ref=f1e328]: 
+              - text: "111"
+          - link [ref=f1e329] [cursor=pointer]:
+            - /url: /article/Embracing-Daily-Git-Routines:-Real-Code-Reviews-on-GitHub-for-Effective-Coding-Practice.-1
+            - 'heading "Embracing Daily Git Routines: Real Code Reviews on GitHub for Effective Coding Practice." [level=1] [ref=f1e330]'
+            - paragraph [ref=f1e331]: Learning to code is just one part of a larger skill set; effectively managing and organizing code is equally crucial. At Bondar Academy, we integrate Git and platforms like GitHub into the core learning cycle. With us, using Git becomes a regular routine, where organizing code in branches, storing it in remote repositories, and collaborating with others through strategies like branching, merging, pull requests, and code reviews are standard practice.
+            - text: Read more...
+            - list [ref=f1e332]:
+              - listitem [ref=f1e333]: YouTube
+              - listitem [ref=f1e334]: Git
+              - listitem [ref=f1e335]: GitHub
+        - generic [ref=f1e337]:
+          - generic [ref=f1e339]:
+            - link [ref=f1e340] [cursor=pointer]:
+              - /url: /profile/Artem%20Bondar
+            - generic [ref=f1e342]:
+              - link "Artem Bondar" [ref=f1e343] [cursor=pointer]:
+                - /url: /profile/Artem%20Bondar
+              - generic [ref=f1e344]: January 27, 2024
+            - button " 75" [ref=f1e346] [cursor=pointer]:
+              - generic [ref=f1e347]: 
+              - text: "75"
+          - link [ref=f1e348] [cursor=pointer]:
+            - /url: /article/Engaging-in-Live-Zoom-Sessions:-Interact-with-Instructors-and-Peers-Ask-Questions-in-Real-Time-1
+            - 'heading "Engaging in Live Zoom Sessions: Interact with Instructors and Peers, Ask Questions in Real-Time" [level=1] [ref=f1e349]'
+            - paragraph [ref=f1e350]: In our increasingly online world, personal engagement remains a crucial element of effective learning. At Bondar Academy, we address this by hosting live Zoom sessions. These sessions provide a platform for live interaction between instructors and students, and among students themselves. Complementing our Slack channel, these live sessions offer an additional avenue for asking questions and engaging in meaningful discussions.
+            - text: Read more...
+            - list [ref=f1e351]:
+              - listitem [ref=f1e352]: Zoom
+              - listitem [ref=f1e353]: Live Sessions
+        - generic [ref=f1e355]:
+          - generic [ref=f1e357]:
+            - link [ref=f1e358] [cursor=pointer]:
+              - /url: /profile/Artem%20Bondar
+            - generic [ref=f1e360]:
+              - link "Artem Bondar" [ref=f1e361] [cursor=pointer]:
+                - /url: /profile/Artem%20Bondar
+              - generic [ref=f1e362]: January 27, 2024
+            - button " 78" [ref=f1e364] [cursor=pointer]:
+              - generic [ref=f1e365]: 
+              - text: "78"
+          - link [ref=f1e366] [cursor=pointer]:
+            - /url: /article/Utilizing-Slack-for-Continuous-Engagement:-Connect-with-Instructors-Share-Insights-and-Collaborate-1
+            - 'heading "Utilizing Slack for Continuous Engagement: Connect with Instructors, Share Insights, and Collaborate" [level=1] [ref=f1e367]'
+            - paragraph [ref=f1e368]: Slack stands out as a widely-used messaging and collaboration platform, celebrated for its convenience and versatility. It enables simultaneous participation in multiple conversations, supports comments and emoji reactions, and allows users to share screenshots, videos, and code snippets. Its functionality extends to making calls in huddle sessions. Given these robust features, Bondar Academy has chosen Slack as our primary communication platform, facilitating seamless interaction and collaboration.
+            - text: Read more...
+            - list [ref=f1e369]:
+              - listitem [ref=f1e370]: Slack
+              - listitem [ref=f1e371]: Community
+              - listitem [ref=f1e372]: Collaboration
+        - generic [ref=f1e374]:
+          - generic [ref=f1e376]:
+            - link [ref=f1e377] [cursor=pointer]:
+              - /url: /profile/Artem%20Bondar
+            - generic [ref=f1e379]:
+              - link "Artem Bondar" [ref=f1e380] [cursor=pointer]:
+                - /url: /profile/Artem%20Bondar
+              - generic [ref=f1e381]: January 27, 2024
+            - button " 65" [ref=f1e383] [cursor=pointer]:
+              - generic [ref=f1e384]: 
+              - text: "65"
+          - link [ref=f1e385] [cursor=pointer]:
+            - /url: /article/Stay-Ahead-with-Bondar-Academy:-Subscribe-to-Our-YouTube-channel-for-Latest-Tech-and-Education-Updates-1
+            - 'heading "Stay Ahead with Bondar Academy: Subscribe to Our YouTube channel for Latest Tech and Education Updates" [level=1] [ref=f1e386]'
+            - paragraph [ref=f1e387]: Who doesn't appreciate high-quality free resources? YouTube serves as an ideal platform for sharing the latest news, updates, and a wealth of tips and tricks in test automation and technology. Keep abreast of these invaluable insights by subscribing to the @bondaracademy YouTube channel.
+            - text: Read more...
+            - list [ref=f1e388]:
+              - listitem [ref=f1e389]: YouTube
+        - generic [ref=f1e391]:
+          - generic [ref=f1e393]:
+            - link [ref=f1e394] [cursor=pointer]:
+              - /url: /profile/Artem%20Bondar
+            - generic [ref=f1e396]:
+              - link "Artem Bondar" [ref=f1e397] [cursor=pointer]:
+                - /url: /profile/Artem%20Bondar
+              - generic [ref=f1e398]: January 27, 2024
+            - button " 66" [ref=f1e400] [cursor=pointer]:
+              - generic [ref=f1e401]: 
+              - text: "66"
+          - link [ref=f1e402] [cursor=pointer]:
+            - /url: /article/Explore-the-Latest-in-Learning:-Bondar-Academy-Blog's-Educational-Insights-from-Our-Experts-1
+            - 'heading "Explore the Latest in Learning: Bondar Academy Blog''s Educational Insights from Our Experts" [level=1] [ref=f1e403]'
+            - paragraph [ref=f1e404]: Discover a treasure trove of knowledge on the Bondar Academy blog. Here, we share an array of tips, techniques, and valuable educational materials, all designed to keep you abreast of the latest technological trends and best practices. For easy access and continual learning, consider bookmarking our blog in your browser.
+            - text: Read more...
+            - list [ref=f1e405]:
+              - listitem [ref=f1e406]: Blog
+        - generic [ref=f1e408]:
+          - generic [ref=f1e410]:
+            - link [ref=f1e411] [cursor=pointer]:
+              - /url: /profile/Artem%20Bondar
+            - generic [ref=f1e413]:
+              - link "Artem Bondar" [ref=f1e414] [cursor=pointer]:
+                - /url: /profile/Artem%20Bondar
+              - generic [ref=f1e415]: January 27, 2024
+            - button " 66" [ref=f1e417] [cursor=pointer]:
+              - generic [ref=f1e418]: 
+              - text: "66"
+          - link [ref=f1e419] [cursor=pointer]:
+            - /url: /article/Take-the-Next-Step:-Join-Bondar-Academy-Today-and-Enroll-into-the-class-1
+            - 'heading "Take the Next Step: Join Bondar Academy Today and Enroll into the class" [level=1] [ref=f1e420]'
+            - paragraph [ref=f1e421]: Are you prepared to transform your educational journey? Begin by signing up at Bondar Academy, then register for our Slack Workspace to start exploring. We offer a range of classes, with some being completely free and others featuring free previews of the initial sections. This allows you to experience our content and teaching approach firsthand, helping you make an informed decision before enrolling in a class.
+            - text: Read more...
+            - list [ref=f1e422]:
+              - listitem [ref=f1e423]: Enroll
+              - listitem [ref=f1e424]: Start for Free
+        - navigation [ref=f1e425]:
+          - list [ref=f1e426]:
+            - listitem:
+              - button "1" [ref=f1e427]
+    - generic [ref=f1e220]:
+      - paragraph [ref=f1e221]: Popular Tags
+      - generic [ref=f1e222]:
+        - generic [ref=f1e223] [cursor=pointer]: Test
+        - generic [ref=f1e224] [cursor=pointer]: Git
+        - generic [ref=f1e225] [cursor=pointer]: Blog
+        - generic [ref=f1e226] [cursor=pointer]: YouTube
+        - generic [ref=f1e227] [cursor=pointer]: Coding
+        - generic [ref=f1e228] [cursor=pointer]: Value-Focused
+        - generic [ref=f1e229] [cursor=pointer]: Bondar Academy
+        - generic [ref=f1e230] [cursor=pointer]: GitHub
+        - generic [ref=f1e231] [cursor=pointer]: Slack
+        - generic [ref=f1e232] [cursor=pointer]: Zoom
+  - contentinfo [ref=f1e233]:
+    - generic [ref=f1e234]:
+      - link "conduit" [ref=f1e235] [cursor=pointer]:
+        - /url: /
+      - generic [ref=f1e236]:
+        - text: © 2026. An interactive learning project from
+        - link "RealWorld OSS Project" [ref=f1e237] [cursor=pointer]:
+          - /url: https://github.com/gothinkster/realworld
+        - text: . Code licensed under MIT. Hosted by
+        - link "Bondar Academy" [ref=f1e238] [cursor=pointer]:
+          - /url: https://bondaracademy.com
+        - text: .
