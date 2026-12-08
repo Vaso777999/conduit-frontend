@@ -1,36 +1,21 @@
-import { test, expect } from "@playwright/test";
+import { test } from "../../playwright-utils/fixtures";
 
 test.describe("Article comments", () => {
-  test.beforeEach(async ({ page }) => {
-    await page.goto("/");
+  test.beforeEach(async ({ pom }) => {
+    await pom.homePage.open();
   });
 
   test("User can add a comment to the first article and delete it", async ({
-    page,
+    pom,
   }) => {
     const commentText = `pw-comment-${Date.now()}`;
-    await page.getByText("Global Feed").click();
-    const firstArticleHeading = page
-      .getByTestId("article-preview-card")
-      .first()
-      .getByRole("heading");
-    await expect(firstArticleHeading).toBeVisible();
-    const articleTitleValue = (await firstArticleHeading.textContent())!.trim();
-    await firstArticleHeading.click();
-    await expect(
-      page.getByRole("heading", { level: 1, name: articleTitleValue }),
-    ).toBeVisible();
-    await page.getByPlaceholder("Write a comment...").fill(commentText);
-    await page.getByRole("button", { name: "Post Comment" }).click();
-    const postedComment = page.locator("app-article-comment", {
-      hasText: commentText,
-    });
-    await expect(postedComment).toBeVisible();
-    await expect(postedComment).toContainText(commentText);
-    await postedComment.locator("i.ion-trash-a").click();
-    await expect(postedComment).toBeHidden();
-    await expect(
-      page.getByRole("heading", { level: 1, name: articleTitleValue }),
-    ).toBeVisible();
+    await pom.homePage.openGlobalFeed();
+    const articleTitleValue = await pom.homePage.openFirstArticle();
+    await pom.articlePage.expectArticleTitle(articleTitleValue);
+    await pom.articlePage.postComment(commentText);
+    await pom.articlePage.expectComment(commentText);
+    await pom.articlePage.deleteComment(commentText);
+    await pom.articlePage.expectCommentRemoved(commentText);
+    await pom.articlePage.expectArticleTitle(articleTitleValue);
   });
 });
